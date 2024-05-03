@@ -1,4 +1,5 @@
-﻿using Microsoft.EntityFrameworkCore;
+﻿using BookSale.Models;
+using Microsoft.EntityFrameworkCore;
 
 namespace BookSale.Data
 {
@@ -8,5 +9,6 @@ namespace BookSale.Data
         {
                 
         }
+        public DbSet<Category> Categories { get; set; }
     }
 }
